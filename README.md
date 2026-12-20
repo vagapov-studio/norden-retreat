@@ -2,9 +2,9 @@
 
 **Сайт загородного ретрита**
 
-[Открыть демо](https://vagapov-studio.netlify.app/portfolio/norden/site/)
+[Открыть демо](https://vagapovstudio.ru/portfolio/norden/site/)
 
-[![Сайт загородного ретрита](assets/cover.png)](https://vagapov-studio.netlify.app/portfolio/norden/site/)
+[![Сайт загородного ретрита](assets/cover.png)](https://vagapovstudio.ru/portfolio/norden/site/)
 
 ## Задача
 
@@ -30,7 +30,7 @@ HTML, CSS и JavaScript. Природная палитра и крупные ф�
 
 ## Связаться
 
-[Обсудить проект в Telegram](https://t.me/vagapov_studio) · [Написать на почту](mailto:vagapov.studio.pro@gmail.com) · [Сайт студии](https://vagapov-studio.netlify.app/)
+[Обсудить проект в Telegram](https://t.me/vagapov_studio) · [Написать на почту](mailto:vagapov.studio.pro@gmail.com) · [Сайт студии](https://vagapovstudio.ru/)
 
 ---
 
